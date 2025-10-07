@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Latihan - Negara & Bahasa</title>
+  <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+  <div class="info">
+    <b>Nama:</b> Safitri Eka Ramadhani <br>
+    <b>NIM:</b> 312410431 <br>
+    <b>Kelas:</b> TI.24.A.3 <br>
+    <b>Mata Kuliah:</b> Pemrograman Web 1
+  </div>
+
+  <h2>Formulir Data Pelanggan</h2>
+
+    <form action="frm.php" method="post" onsubmit="kirimData(event)">
+        <header>Data Pelanggan</header>
+        <div>
+            <label for="nama">Nama:</label>
+            <input type="text" id="nama" name="nama" required>
+        </div>
+
+        <div>
+            <label for="negara">Negara:</label>
+            <select id="negara" name="negara" required>
+            <option value="">-- Pilih Negara --</option>
+            <option value="Indonesia">Indonesia</option>
+            <option value="Jepang">Jepang</option>
+            <option value="Korea Selatan">Korea Selatan</option>
+            <option value="Perancis">Perancis</option>
+            <option value="Jerman">Jerman</option>
+            <option value="Amerika Serikat">Amerika Serikat</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="alamat">Alamat:</label>
+            <textarea id="alamat" name="alamat" required></textarea>
+        </div>
+
+        <div>
+            <label for="bahasa">Bahasa Negara:</label>
+            <select id="bahasa" name="bahasa[]" multiple required>
+            <option value="Bahasa Indonesia">Bahasa Indonesia</option>
+            <option value="Bahasa Jepang">Bahasa Jepang</option>
+            <option value="Bahasa Korea">Bahasa Korea</option>
+            <option value="Bahasa Perancis">Bahasa Perancis</option>
+            <option value="Bahasa Jerman">Bahasa Jerman</option>
+            <option value="Bahasa Inggris">Bahasa Inggris</option>
+            </select>
+        </div>
+
+        <div class="gender-group" style="grid-column: 1 / 2;">
+            <label>Jenis Kelamin:</label>
+            <label><input type="radio" name="gender" value="Laki-laki" required> Laki-laki</label>
+            <label><input type="radio" name="gender" value="Perempuan" required> Perempuan</label>
+        </div>
+
+        <div class="full-width">
+            <input type="submit" value="Kirim Data">
+        </div>
+  </form>
+</body>
+</html>
